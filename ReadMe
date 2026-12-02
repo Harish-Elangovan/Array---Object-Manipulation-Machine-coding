@@ -1,0 +1,45 @@
+Array & Object Manipulation
+
+Exercise: Employee Data Transformation
+
+Given the following data:
+
+const employees = [
+  { id: 1, name: "Amit", department: "Engineering", salary: 80000 },
+  { id: 2, name: "Neha", department: "HR", salary: 50000 },
+  { id: 3, name: "Rahul", department: "Engineering", salary: 90000 },
+  { id: 4, name: "Priya", department: "Engineering", salary: 75000 },
+  { id: 5, name: "Karan", department: "HR", salary: 60000 },
+  { id: 6, name: "Divya", department: "Marketing", salary: 70000 }
+];
+
+Requirements
+Implement the following functions:
+
+    Task 1 — Filter employees
+    Return employees whose salary is greater than a given salary threshold.
+
+    Task 2 — Transform employee data
+    Return an array containing only employee names.
+
+    Task 3 — Calculate total salary
+    Calculate the total salary of all employees.
+
+    Task 4 — Group employees by department
+    Return employees grouped by department.
+
+    Task 5 — Find highest-paid employee
+    Return the employee with the highest salary.
+
+    Task 6 — Department salary summary
+    Return an object where each department has:
+    - Total salary.
+    - Number of employees.
+    - Average salary.
+
+Acceptance criteria
+- Do not mutate the original array.
+- Use appropriate array methods (map, filter, reduce, etc.).
+- Handle an empty array appropriately.
+- Avoid unnecessarily complicated logic.
+- Each function should be reusable.
